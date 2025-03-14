@@ -1,0 +1,9 @@
+.dockerignore
+Dockerfile
+.git
+.log
+tmp
+deps
+*.ez
+releases
+erl_crash.dump
